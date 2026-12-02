@@ -1,0 +1,4 @@
+interface:
+  display_name: "运营宝 31 产线 Query 制作"
+  short_description: "按题目搜验抖音原片，给同题独立配源，处理链接提交和解析返工"
+  default_prompt: "使用 $openvam-line31-query 帮我核验这批 Query 的原片候选、有效时间和题介，按本批授权处理。"

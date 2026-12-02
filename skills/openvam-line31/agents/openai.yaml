@@ -1,0 +1,4 @@
+interface:
+  display_name: "运营宝 31 产线工作流"
+  short_description: "安排整批开工、跨设备接续、直连验收、回执对账和复审复盘"
+  default_prompt: "使用 $openvam-line31 读取本批已领任务和待办队列，按截止时间整理范围、规则及可继续的步骤。"

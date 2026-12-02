@@ -1,0 +1,4 @@
+interface:
+  display_name: "运营宝 31 产线二创与提审"
+  short_description: "从原片剪辑并保留原声，复查同步字幕、无脸封面和 V2 提审回执"
+  default_prompt: "使用 $openvam-line31-edit 按本批规则核对二创素材，完成剪辑验片和当次授权范围内的提审对账。"
